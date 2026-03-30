@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Harmony | A Wish for World Peace</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #0d47a1;
+            --primary-mid: #1976d2;
+            --primary-light: #bbdefb;
+            --accent-blue: #00bcd4;
+            --text-color: #2c3e50;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(13, 71, 161, 0.7), rgba(13, 71, 161, 0.7)), 
+                        url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--white);
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: fadeInDown 1.5s ease-out;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            font-weight: 300;
+            animation: fadeInUp 1.5s ease-out;
+        }
+
+        /* Floating Dove Animation */
+        .dove-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 10% ;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+
+        /* Interactive Counter Section */
+        .wish-section {
+            background: var(--white);
+            text-align: center;
+            border-radius: 20px;
+            margin-top: 50px;
+            padding: 60px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .wish-btn {
+            background: var(--primary-mid);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s;
+            box-shadow: 0 5px 15px rgba(25, 118, 210, 0.4);
+        }
+
+        .wish-btn:hover {
+            background: var(--primary-dark);
+            transform: scale(1.05);
+        }
+
+        .wish-btn:active {
+            transform: scale(0.95);
+        }
+
+        .counter-display {
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+            margin: 20px 0;
+        }
+
+        /* Quotes */
+        .quotes-section {
+            font-style: italic;
+            text-align: center;
+            color: var(--primary-dark);
+        }
+
+        .quote-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: var(--white);
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 80px;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            section { padding: 50px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="dove-icon">🕊️</div>
+        <div class="hero-content">
+            <h1>May Peace Prevail on Earth</h1>
+            <p>In a world of diversity, let our common humanity be the bridge that connects us. Beyond borders and beliefs, we are one family under the same blue sky.</p>
+        </div>
+    </header>
+
+    <section>
+        <div class="quotes-section">
+            <p class="quote-text">"Peace begins with a smile."</p>
+            <p style="margin-top: 10px;">— Mother Teresa</p>
+        </div>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Compassion</h3>
+                <p>Understanding the suffering of others is the first step toward a more harmonious society. Let us lead with our hearts.</p>
+            </div>
+            <div class="card">
+                <h3>Unity</h3>
+                <p>Our differences are not barriers, but colors in the beautiful tapestry of human existence. Together, we are stronger.</p>
+            </div>
+            <div class="card">
+                <h3>Hope</h3>
+                <p>Even in the darkest times, the light of peace persists. We hold the torch for the generations to come.</p>
+            </div>
+        </div>
+
+        <div class="wish-section">
+            <h2>Join the Global Prayer</h2>
+            <p>Click the button below to send a virtual wish for world peace.</p>
+            <div class="counter-display" id="wishCounter">1,240,582</div>
+            <button class="wish-btn" onclick="addWish()">Send a Wish for Peace</button>
+            <p id="thankYouMsg" style="margin-top: 15px; color: var(--accent-blue); display: none;">Thank you for your beautiful wish!</p>
+        </div>
+    </section>
+
+    <section style="text-align: center;">
+        <h2 style="color: var(--primary-dark); margin-bottom: 20px;">Why Peace Matters</h2>
+        <p style="max-width: 800px; margin: 0 auto; color: #555;">
+            Peace is not merely the absence of war, but the presence of justice, law, and order. It is the environment in which every child can dream, every artist can create, and every person can live without fear. By choosing dialogue over conflict, we build a foundation for sustainable prosperity.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2023 Vision for Humanity | Dedicated to Global Harmony</p>
+        <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.7;">"Darkness cannot drive out darkness; only light can do that." — Martin Luther King Jr.</p>
+    </footer>
+
+    <script>
+        // Simple counter logic
+        let count = 1240582;
+        
+        function addWish() {
+            count++;
+            document.getElementById('wishCounter').innerText = count.toLocaleString();
+            
+            const btn = document.querySelector('.wish-btn');
+            const msg = document.getElementById('thankYouMsg');
+            
+            btn.style.display = 'none';
+            msg.style.display = 'block';
+            
+            // Optional: Create some floating emoji effects
+            createHeart();
+        }
+
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '💙';
+            heart.style.position = 'fixed';
+            heart.style.left = '50%';
+            heart.style.bottom = '20%';
+            heart.style.fontSize = '2rem';
+            heart.style.transition = 'all 2s ease-out';
+            heart.style.zIndex = '1000';
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.style.transform = `translate(${(Math.random() - 0.5) * 200}px, -300px)`;
+                heart.style.opacity = '0';
+            }, 50);
+
+            setTimeout(() => {
+                document.body.removeChild(heart);
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
